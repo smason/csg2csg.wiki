@@ -1,0 +1,45 @@
+# notes
+
+API seems weird, seems to be:
+
+```python
+src = MCNPInput(in_path)
+src.read()
+dst = PhitsInput()
+dst.from_input(src)
+dst.write_phits(path_out)
+```
+
+why is `PhitsInput` being created empty then overwritten with the MCNP data.  why not:
+
+```python
+src = read_mcnp(in_path)
+write_phits(src, out_path)
+```
+
+# task list
+
+## small
+
+* fix up flake issues
+* convert tests to use `pytest`
+* use more f-strings
+* use idiomatic array initialisation (e.g. `x = [a,b,c]` instead of `x = [0] * 3; x[0] = a; x[1] = b; x[2] = c`)
+* use numpy better, e.g. lots of manual matrix algebra that takes many lines would be much shorter
+* pass strings to `logging` module better
+
+## intermediate
+
+* refactor MCNP continuation handling out
+
+## large
+
+* add support for more input file types: OpenMC, Phits, and Fluka
+
+## potentially controversial
+
+* add type hints?
+* drop the `Card` base class: it doesn't seem to do anything and the only method it provides (i.e. `__str__`) is broken
+* change `Enum` usage in `ParticleNames.py` to just use human names as the value.  would mean that the `particleToGeneric` method would become trivial, and the associated busy work of maintaining `UnitTestParticle` could mostly disappear
+* try and reduce mutation of state
+* swap from `__` "private" methods to a single `_` — seems to be trying to force a coding style onto a language that isn't natural
