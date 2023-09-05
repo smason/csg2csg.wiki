@@ -51,6 +51,7 @@ write_phits(src, out_path)
 
 ## large
 
+* finish Serpent input support
 * add support for more input file types: OpenMC, Phits, and Fluka
 
 ## potentially controversial
