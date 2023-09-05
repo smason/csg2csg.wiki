@@ -19,11 +19,20 @@ write_phits(src, out_path)
 
 ## Monte Carlo codes
 
-* MCNP - https://mcnp.lanl.gov/ (Monte Carlo N-Particle) "general-purpose transport of many particles including neutrons, photons, electrons, ions, and many other elementary particles, up to 1 TeV/nucleon"
-* Serpent  - https://serpent.vtt.fi/ "three-dimensional continuous-energy neutron and photon transport code"
-* OpenMC - https://openmc.org/ "community-developed Monte Carlo neutron and photon transport code"
-* PHITS - https://phits.jaea.go.jp/  (Particle and Heavy Ion Transport code System) "transport of all particles over wide energy ranges"
-* FLUKA https://fluka.cern/ (FLUktuirende KAskade) "interaction and transport of hadrons, leptons, and photons from keV to cosmic ray energies in any material"
+* **MCNP** - https://mcnp.lanl.gov/ (Monte Carlo N-Particle) "general-purpose transport of many particles including neutrons, photons, electrons, ions, and many other elementary particles, up to 1 TeV/nucleon"
+  * https://mcnp.lanl.gov/manual.html
+  * see Serpment site for example data files
+
+* **Serpent** - https://serpent.vtt.fi/ "three-dimensional continuous-energy neutron and photon transport code"
+  * https://serpent.vtt.fi/mediawiki/index.php/Input_syntax_manual
+  * https://serpent.vtt.fi/mediawiki/index.php/Validation_and_verification
+  * https://serpent.vtt.fi/mediawiki/index.php/Category:Example_input_files
+
+* **OpenMC** - https://openmc.org/ "community-developed Monte Carlo neutron and photon transport code"
+
+* **PHITS** - https://phits.jaea.go.jp/  (Particle and Heavy Ion Transport code System) "transport of all particles over wide energy ranges"
+
+* **FLUKA** https://fluka.cern/ (FLUktuirende KAskade) "interaction and transport of hadrons, leptons, and photons from keV to cosmic ray energies in any material"
 
 # task list
 
