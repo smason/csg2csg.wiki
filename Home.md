@@ -47,7 +47,12 @@ write_phits(src, out_path)
 
 ## intermediate
 
-* refactor MCNP continuation handling out
+* refactor MCNP line continuation handling out
+* more tests
+  * pull demo files from internet where possible (Serpent has a few)
+  * more unit tests covering input and output of each file type
+  * maybe some automatic end-to-end tests:
+    * e.g. check that format A => A gives the same output as A => B => A
 
 ## large
 
