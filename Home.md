@@ -38,9 +38,9 @@ write_phits(src, out_path)
 
 ## small
 
-* fix up flake issues
-* convert tests to use `pytest`
-* use more f-strings
+* [x] fix up flake issues
+* [x] convert tests to use `pytest`
+* [x] use more f-strings
 * use idiomatic array initialisation (e.g. `x = [a,b,c]` instead of `x = [0] * 3; x[0] = a; x[1] = b; x[2] = c`)
 * use numpy better, e.g. lots of manual matrix algebra that takes many lines would be much shorter
 * pass strings to `logging` module better
